@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0a1128;
+  --color-navy-deep: #020813;
+  --color-cyan: #00f5ff;
+  --color-amber: #ffb703;
+  --color-paper: #e6f1ff;
+  --color-paper-dim: #8892b0;
+  --color-line: rgba(0, 245, 255, 0.25);
+  --color-line-dim: rgba(0, 245, 255, 0.08);
+
+  --font-display: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+}
+
+/* Custom Global Reset and Layout */
+:root {
+  background-color: #020813;
+  color: #8892b0;
+}
+
+body {
+  margin: 0;
+  background-color: #020813;
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Blueprint Grid Background Pattern */
+.blueprint-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(0, 245, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 245, 255, 0.05) 1px, transparent 1px);
+}
+
+/* Custom Interactive States */
+.focus-ring:focus-visible {
+  outline: 2px solid #00f5ff;
+  outline-offset: 4px;
+}
